@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Haha, you’re nosey</title>
+<meta name="claude:search" content="A playful mobile landing page reached by scanning a QR code. It teases the scanner for being nosey, then invites them to join a bar and restaurant loyalty app for free drinks and 5% off every tab, with one big sign-up button. Bold, bright, loyalty rewards promo.">
+<style>
+:root{
+  --bg:#fff4e0; --ink:#1d1230; --card:#ffffff; --accent:#ff3d71; --accent-ink:#ffffff; --pop:#ffd23f; --muted:#5b4d73;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#1a0f2e;--ink:#fff4e0;--card:#2a1b47;--accent:#ff5c8a;--accent-ink:#1a0f2e;--pop:#ffd23f;--muted:#c9b8e8}
+}
+:root[data-theme="dark"]{--bg:#1a0f2e;--ink:#fff4e0;--card:#2a1b47;--accent:#ff5c8a;--accent-ink:#1a0f2e;--pop:#ffd23f;--muted:#c9b8e8}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS","Avenir Next",system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+main{width:100%;max-width:440px;text-align:center}
+.emoji{font-size:84px;line-height:1;display:inline-block;animation:peek 2.4s ease-in-out infinite}
+@keyframes peek{0%,100%{transform:translateX(-8px) rotate(-6deg)}50%{transform:translateX(8px) rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){.emoji{animation:none}}
+h1{font-size:clamp(40px,12vw,56px);line-height:1;margin:14px 0 8px;letter-spacing:-1px}
+h1 span{background:var(--pop);color:#1d1230;padding:0 .15em;border-radius:8px;display:inline-block;transform:rotate(-2deg)}
+.sub{font-size:19px;color:var(--muted);margin:0 0 24px}
+.card{background:var(--card);border-radius:22px;padding:22px 20px;box-shadow:0 8px 0 rgba(0,0,0,.12);margin-bottom:24px}
+.card h2{margin:0 0 14px;font-size:22px}
+.perks{list-style:none;margin:0;padding:0;display:grid;gap:10px;text-align:left}
+.perks li{display:flex;gap:12px;align-items:center;font-size:18px;font-weight:700}
+.perks .ico{font-size:28px}
+.btn{display:block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:800;font-size:22px;padding:18px 20px;border-radius:999px;box-shadow:0 6px 0 rgba(0,0,0,.2);transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.fine{font-size:13px;color:var(--muted);margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <div class="emoji" aria-hidden="true">👀</div>
+  <h1>Haha, you’re <span>nosey</span> as f*ck.</h1>
+  <p class="sub">But since you’re here, you might as well get rewarded for it.</p>
+  <div class="card">
+    <h2>Join our loyalty app</h2>
+    <ul class="perks">
+      <li><span class="ico">🍹</span> Free drinks</li>
+      <li><span class="ico">💸</span> 5% off every tab</li>
+      <li><span class="ico">⚡</span> Takes about a minute</li>
+    </ul>
+  </div>
+  <a class="btn" href="https://tangenhospitality.myguestaccount.com/en-us/guest/enroll?card-template=JTEldXJsLXBhcmFtLWFlcy1rZXklazFkQTZVYzh6Uk95bTc3bEJLcFBydz09JTd0UzB1ZFoxL3pFT1Z2VENpMjBOdmc9PQ%3D%3D&template=0">Sign me up 🎉</a>
+  <p class="fine">Nosey people drink better.</p>
+</main>
+</body>
+</html>
